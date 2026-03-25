@@ -100,62 +100,6 @@ Task Management is a lightweight, Trello-inspired project management web applica
 </context>
 
 <PRD>
-# Technical Architecture
-
-## System Components
-
-- **Frontend:** Single-page application (React or Vue) with drag-and-drop support (react-beautiful-dnd or similar)
-- **Backend API:** RESTful API (Node.js/Express or equivalent) serving JSON; WebSocket layer for real-time card movement and notifications
-- **Database:** Relational DB (PostgreSQL) for structured data (users, boards, cards, members); Redis for session management and notification queuing
-- **Auth:** JWT tokens with refresh token rotation; bcrypt password hashing
-- **File Storage:** Object storage (S3-compatible) for card attachments
-- **Email:** Transactional email service (SendGrid or Resend) for invites and notifications
-
-## Data Models
-
-**User:** id, email, password_hash, display_name, avatar_url, created_at
-
-**Board:** id, name, description, color, visibility (private/team), owner_id, created_at, archived_at
-
-**BoardMember:** id, board_id, user_id, role (owner/admin/member), joined_at
-
-**Column:** id, board_id, name, position (order index), created_at
-
-**Card:** id, column_id, board_id, title, description, priority (low/medium/high), due_date, position, created_by, created_at, updated_at
-
-**CardAssignee:** id, card_id, user_id
-
-**Label:** id, board_id, name, color
-
-**CardLabel:** card_id, label_id
-
-**Attachment:** id, card_id, file_url, file_name, uploaded_by, created_at
-
-**ActivityLog:** id, board_id, card_id (nullable), actor_id, action_type, payload (JSON), created_at
-
-**Notification:** id, user_id, type, reference_id, read, created_at
-
-## APIs and Integrations
-
-- `POST /auth/register`, `POST /auth/login`, `POST /auth/logout`, `POST /auth/refresh`
-- `GET/POST /boards`, `GET/PUT/DELETE /boards/:id`
-- `POST /boards/:id/members`, `DELETE /boards/:id/members/:userId`
-- `GET/POST /boards/:id/columns`, `PUT/DELETE /columns/:id`, `PUT /columns/:id/reorder`
-- `GET/POST /boards/:id/cards`, `GET/PUT/DELETE /cards/:id`, `PUT /cards/:id/move`
-- `GET/POST /boards/:id/labels`, `POST/DELETE /cards/:id/labels/:labelId`
-- `GET /cards/:id/activity`, `GET /boards/:id/activity`
-- `GET/PUT /notifications` (mark read), `GET /users/me`, `PUT /users/me`
-- `POST /cards/:id/attachments`, `DELETE /attachments/:id`
-- `GET /search?q=&boardId=`
-- WebSocket channel: `board:{id}` for real-time column/card updates
-
-## Infrastructure Requirements
-
-- Containerized deployment (Docker + Docker Compose for local; Kubernetes or Railway/Render for prod)
-- PostgreSQL with connection pooling (PgBouncer or built-in pool)
-- Redis for sessions and WebSocket pub/sub
-- CDN for static frontend assets
-- S3-compatible bucket for attachments
 
 # Development Roadmap
 
@@ -241,6 +185,5 @@ Task Management is a lightweight, Trello-inspired project management web applica
 
 ## Key References
 - Trello product as UX baseline
-- react-beautiful-dnd / dnd-kit for drag-and-drop implementation
 - TaskMaster AI (the dev tool) for task generation from this PRD (`task-master parse-prd .taskmaster/docs/task-management-prd.md`)
 </PRD>
