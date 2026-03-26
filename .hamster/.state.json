@@ -1,0 +1,381 @@
+{
+  "last_sync": "2026-03-25T12:55:55.374545Z",
+  "account_id": "da9bd63e-639a-4c97-a109-d20516ca9fec",
+  "account_name": "Mohammad Safia's Team",
+  "account_slug": "mohammad-safias-team",
+  "entities": {
+    "briefs": {
+      "d3ec664a-71b9-43c0-b7ab-6616d660c6af": {
+        "updated_at": "2026-03-25T12:38:47.844318Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/brief.md",
+        "slug": "lightweight-trello-inspired-task-manager",
+        "document_id": "363cd2d8-f69a-41d7-88a0-549dba14108c",
+        "title": "Lightweight Trello Inspired Task Manager"
+      }
+    },
+    "tasks": {
+      "09ba8eec-c15a-431b-8c0f-4d5a87142214": {
+        "updated_at": "2026-03-25T12:44:12.52171Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-16-implement-apply-and-remove-labels-on-cards-api-notes.md",
+        "slug": "implement-apply-and-remove-labels-on-cards-api-notes",
+        "document_id": "fb849a95-fab8-48f0-9605-2a10604f1e35",
+        "title": "Implement apply and remove labels on cards API - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-16"
+      },
+      "0b29401c-21fb-482f-b132-649746b071bc": {
+        "updated_at": "2026-03-25T12:45:15.038335Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-36-implement-card-member-assignment-within-the-detail-view-notes.md",
+        "slug": "implement-card-member-assignment-within-the-detail-view-notes",
+        "document_id": "a171b2ce-829a-40ee-8fc1-f7d5d42b9344",
+        "title": "Implement card member assignment within the detail view - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-36"
+      },
+      "1324dedc-52b5-488e-9b37-06accb0ff47f": {
+        "updated_at": "2026-03-25T12:39:58.2568Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-1-users-can-register-and-authenticate-securely-notes.md",
+        "slug": "users-can-register-and-authenticate-securely-notes",
+        "document_id": "ad11efff-8396-4966-a556-ca6174aff074",
+        "title": "Users can register and authenticate securely - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-1"
+      },
+      "1ef665cc-9b89-4b38-9eb0-475585c166d9": {
+        "updated_at": "2026-03-25T12:44:31.637645Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-22-implement-authentication-middleware-for-protected-routes-notes.md",
+        "slug": "implement-authentication-middleware-for-protected-routes-notes",
+        "document_id": "94a34370-cf33-4942-a4f9-0f2e01a91363",
+        "title": "Implement authentication middleware for protected routes - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-22"
+      },
+      "2c34b118-995c-45cc-b6d7-c6d95abcc49c": {
+        "updated_at": "2026-03-25T12:44:25.461385Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-21-build-the-board-creation-form-with-name-description-and-background-selection-not.md",
+        "slug": "build-the-board-creation-form-with-name-description-and-background-selection-not",
+        "document_id": "5b3d7c63-2e45-4659-bbd7-583a03efebef",
+        "title": "Build the board creation form with name, description, and background selection - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-21"
+      },
+      "3629caa3-4250-4a63-985f-a7b7fc028686": {
+        "updated_at": "2026-03-25T12:43:58.05802Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-11-implement-activity-log-recording-and-api-for-cards-and-boards-notes.md",
+        "slug": "implement-activity-log-recording-and-api-for-cards-and-boards-notes",
+        "document_id": "06e19144-3393-41ba-9be3-1174c8046ada",
+        "title": "Implement activity log recording and API for cards and boards - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-11"
+      },
+      "3e8c2577-365d-4d8a-a3ef-09892fccd321": {
+        "updated_at": "2026-03-25T12:44:20.981024Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-18-implement-in-app-notification-system-for-assignments-and-mentions-notes.md",
+        "slug": "implement-in-app-notification-system-for-assignments-and-mentions-notes",
+        "document_id": "1bb9d7ab-bc25-447d-bf18-22531bf333bd",
+        "title": "Implement in-app notification system for assignments and mentions - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-18"
+      },
+      "41064a37-280f-41ea-b0f6-779dcc43cee2": {
+        "updated_at": "2026-03-25T12:45:17.52752Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-37-build-registration-and-login-ui-with-session-persistence-notes.md",
+        "slug": "build-registration-and-login-ui-with-session-persistence-notes",
+        "document_id": "ba002841-ca29-442a-9bce-7ebd8f2526ab",
+        "title": "Build registration and login UI with session persistence - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-37"
+      },
+      "5486237d-efbf-456e-bcbd-53aad91bba02": {
+        "updated_at": "2026-03-25T12:44:14.832485Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-17-implement-invite-by-email-api-endpoint-with-role-assignment-notes.md",
+        "slug": "implement-invite-by-email-api-endpoint-with-role-assignment-notes",
+        "document_id": "4e5fd94d-1f62-4a10-8d6e-01c8439559e4",
+        "title": "Implement invite-by-email API endpoint with role assignment - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-17"
+      },
+      "54f45bc8-da60-42ab-9f5b-d637d23bc9d5": {
+        "updated_at": "2026-03-25T12:42:59.377754Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-7-activity-notifications-search-and-real-time-updates-are-available-notes.md",
+        "slug": "activity-notifications-search-and-real-time-updates-are-available-notes",
+        "document_id": "9dae73e0-eb1d-452d-9cbd-210d2f61c14f",
+        "title": "Activity, notifications, search, and real-time updates are available - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-7"
+      },
+      "5eed4fee-2d6a-4cdf-9fd0-c21cec22f651": {
+        "updated_at": "2026-03-25T12:40:32.092739Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-3-board-members-can-be-invited-and-managed-notes.md",
+        "slug": "board-members-can-be-invited-and-managed-notes",
+        "document_id": "0dc309d7-7cc0-4d9f-9a9c-340a7f6654a4",
+        "title": "Board members can be invited and managed - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-3"
+      },
+      "61c65e63-dc87-4b4e-8f66-39963cd3a84a": {
+        "updated_at": "2026-03-25T12:44:05.158125Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-14-implement-column-data-model-and-crud-api-notes.md",
+        "slug": "implement-column-data-model-and-crud-api-notes",
+        "document_id": "70ed6db2-4e43-44d4-af25-e137cfd40b53",
+        "title": "Implement column data model and CRUD API - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-14"
+      },
+      "66fa0a98-7889-4eb8-b2df-f471eb74cabc": {
+        "updated_at": "2026-03-25T12:44:46.340314Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-26-implement-the-boards-dashboard-listing-all-user-accessible-boards-notes.md",
+        "slug": "implement-the-boards-dashboard-listing-all-user-accessible-boards-notes",
+        "document_id": "d4df7a83-10ed-41bf-87ee-891394d950e3",
+        "title": "Implement the boards dashboard listing all user-accessible boards - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-26"
+      },
+      "67d229e7-3309-4d4b-9939-ece074c80c03": {
+        "updated_at": "2026-03-25T12:44:02.811755Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-13-implement-drag-and-drop-card-movement-between-columns-notes.md",
+        "slug": "implement-drag-and-drop-card-movement-between-columns-notes",
+        "document_id": "df3fc6f2-afb2-40ea-9ecf-938a67d5f01f",
+        "title": "Implement drag-and-drop card movement between columns - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-13"
+      },
+      "7225bc8e-3ac6-41f2-b6e5-3eb82d0ca40a": {
+        "updated_at": "2026-03-25T12:45:39.7139Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-39-build-user-profile-page-with-display-name-avatar-and-password-change-notes.md",
+        "slug": "build-user-profile-page-with-display-name-avatar-and-password-change-notes",
+        "document_id": "fc1245c6-d6af-4850-a5de-b817a75e767f",
+        "title": "Build user profile page with display name, avatar, and password change - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-39"
+      },
+      "82118b63-4314-4f92-9a91-a8b0b80b350f": {
+        "updated_at": "2026-03-25T12:41:05.678657Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-4-columns-and-cards-can-be-created-on-a-board-notes.md",
+        "slug": "columns-and-cards-can-be-created-on-a-board-notes",
+        "document_id": "de144d86-0ce3-40fa-9d09-a227312533f3",
+        "title": "Columns and cards can be created on a board - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-4"
+      },
+      "8236e753-8669-4130-b2c4-a698fde4ba08": {
+        "updated_at": "2026-03-25T12:44:22.725344Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-19-implement-card-data-model-and-creation-api-notes.md",
+        "slug": "implement-card-data-model-and-creation-api-notes",
+        "document_id": "a58c31b1-2704-41b5-8905-203528eb765a",
+        "title": "Implement card data model and creation API - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-19"
+      },
+      "8eae63bb-d09e-44f5-a98a-382fef7d22ee": {
+        "updated_at": "2026-03-25T12:45:12.499893Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-34-implement-global-search-across-boards-and-cards-notes.md",
+        "slug": "implement-global-search-across-boards-and-cards-notes",
+        "document_id": "155abd78-f676-4772-9a09-62abc084aeff",
+        "title": "Implement global search across boards and cards - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-34"
+      },
+      "8f2d4404-c7ce-4cfb-b6da-53e190db5bab": {
+        "updated_at": "2026-03-25T12:44:11.847396Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-15-implement-login-endpoint-and-jwt-token-refresh-flow-notes.md",
+        "slug": "implement-login-endpoint-and-jwt-token-refresh-flow-notes",
+        "document_id": "e77c95a7-0847-4884-b7dd-5c72c3fa585e",
+        "title": "Implement login endpoint and JWT token refresh flow - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-15"
+      },
+      "902f2d71-8a14-40fa-ba74-83d912d7e506": {
+        "updated_at": "2026-03-25T12:45:04.646449Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-31-implement-board-view-filtering-by-label-assignee-and-priority-notes.md",
+        "slug": "implement-board-view-filtering-by-label-assignee-and-priority-notes",
+        "document_id": "232db97b-e4e4-43c8-91aa-a8f3fe92695f",
+        "title": "Implement board view filtering by label, assignee, and priority - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-31"
+      },
+      "92dc81e3-7e2d-4cb9-a05f-e8698302cd99": {
+        "updated_at": "2026-03-25T12:45:11.127666Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-33-implement-column-management-ui-create-rename-reorder-delete-notes.md",
+        "slug": "implement-column-management-ui-create-rename-reorder-delete-notes",
+        "document_id": "6d387ba5-f0d4-4f9b-96f3-897c2a0602f5",
+        "title": "Implement column management UI (create, rename, reorder, delete) - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-33"
+      },
+      "945048da-3f55-425e-ab4e-77a4651774b5": {
+        "updated_at": "2026-03-25T12:44:46.874605Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-28-implement-member-removal-api-endpoint-notes.md",
+        "slug": "implement-member-removal-api-endpoint-notes",
+        "document_id": "8376bf46-b499-477b-95ef-0e0fbd93540d",
+        "title": "Implement member removal API endpoint - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-28"
+      },
+      "9fb11320-6184-4847-9076-210867466ce2": {
+        "updated_at": "2026-03-25T12:44:50.338589Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-29-build-the-card-detail-modal-with-rich-description-due-date-and-priority-notes.md",
+        "slug": "build-the-card-detail-modal-with-rich-description-due-date-and-priority-notes",
+        "document_id": "f90d4fdf-92f0-4417-86db-09bb3374740b",
+        "title": "Build the card detail modal with rich description, due date, and priority - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-29"
+      },
+      "a8f7f683-1e0e-4b13-888d-6a6b568afa32": {
+        "updated_at": "2026-03-25T12:40:04.510347Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-2-boards-can-be-created-and-managed-notes.md",
+        "slug": "boards-can-be-created-and-managed-notes",
+        "document_id": "d32ca1a4-b84f-4120-8cac-ac498ec505df",
+        "title": "Boards can be created and managed - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-2"
+      },
+      "a9079042-a773-49ae-9e52-e455daea366c": {
+        "updated_at": "2026-03-25T12:43:56.400128Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-10-implement-board-scoped-label-data-model-and-crud-api-notes.md",
+        "slug": "implement-board-scoped-label-data-model-and-crud-api-notes",
+        "document_id": "9428f074-15b8-4052-974f-c643d35f1747",
+        "title": "Implement board-scoped label data model and CRUD API - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-10"
+      },
+      "b56e01ea-c24d-4340-bb9b-5a2d30674858": {
+        "updated_at": "2026-03-25T12:44:22.902783Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-20-persist-card-column-and-position-after-a-move-notes.md",
+        "slug": "persist-card-column-and-position-after-a-move-notes",
+        "document_id": "0c9f5ea4-c41c-4027-a0af-a802f7c1099b",
+        "title": "Persist card column and position after a move - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-20"
+      },
+      "b6bcd09e-7210-4289-8266-2d7f19424a62": {
+        "updated_at": "2026-03-25T12:45:45.637994Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-40-implement-real-time-board-updates-via-websocket-notes.md",
+        "slug": "implement-real-time-board-updates-via-websocket-notes",
+        "document_id": "8a669de0-d474-4b01-b51f-483652c050d0",
+        "title": "Implement real-time board updates via WebSocket - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-40"
+      },
+      "bb7dd46f-8fca-4fa3-8c05-7d4d4b7c2fd0": {
+        "updated_at": "2026-03-25T12:43:55.549905Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-9-implement-board-membership-data-model-and-role-system-notes.md",
+        "slug": "implement-board-membership-data-model-and-role-system-notes",
+        "document_id": "929f7513-6405-49d8-9360-ec2e96668ae5",
+        "title": "Implement board membership data model and role system - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-9"
+      },
+      "bb9c64cc-23e3-4e8f-a07d-3ebea6d8c8e3": {
+        "updated_at": "2026-03-25T12:44:45.15471Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-25-implement-email-notification-dispatch-for-assignments-notes.md",
+        "slug": "implement-email-notification-dispatch-for-assignments-notes",
+        "document_id": "f9e017db-3abd-4144-89a6-891f1ea50da6",
+        "title": "Implement email notification dispatch for assignments - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-25"
+      },
+      "e5b8027c-e68f-4537-bebd-4e24b8ba2864": {
+        "updated_at": "2026-03-25T12:42:13.276016Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-6-labels-and-filtering-can-be-applied-to-cards-notes.md",
+        "slug": "labels-and-filtering-can-be-applied-to-cards-notes",
+        "document_id": "b657bb54-6830-46b4-91f9-9c201bae893c",
+        "title": "Labels and filtering can be applied to cards - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-6"
+      },
+      "e5eb451e-55e6-4649-b114-fd44b737a80c": {
+        "updated_at": "2026-03-25T12:41:41.00808Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-5-cards-can-be-moved-and-have-rich-details-notes.md",
+        "slug": "cards-can-be-moved-and-have-rich-details-notes",
+        "document_id": "2ea3d9ca-9bd5-42d9-b7e8-b1cea33f2886",
+        "title": "Cards can be moved and have rich details - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-5"
+      },
+      "ec41bf00-f561-4f71-852b-5b9180ead205": {
+        "updated_at": "2026-03-25T12:45:32.664329Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-38-implement-card-creation-ui-within-columns-notes.md",
+        "slug": "implement-card-creation-ui-within-columns-notes",
+        "document_id": "edd29a0d-6359-4850-9841-af9ab0aa14ce",
+        "title": "Implement card creation UI within columns - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-38"
+      },
+      "ee46bf3b-0cc9-4bfd-b4eb-d70366a84d13": {
+        "updated_at": "2026-03-25T12:45:14.070562Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-35-implement-board-settings-ui-for-editing-name-visibility-and-archiving-notes.md",
+        "slug": "implement-board-settings-ui-for-editing-name-visibility-and-archiving-notes",
+        "document_id": "fc8b85f2-5869-4ab1-b028-2a3ceb9547bd",
+        "title": "Implement board settings UI for editing name, visibility, and archiving - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-35"
+      },
+      "f09e42dd-3c52-4b07-8136-0af1777be382": {
+        "updated_at": "2026-03-25T12:44:00.420922Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-12-implement-board-data-model-and-api-endpoints-for-crud-operations-notes.md",
+        "slug": "implement-board-data-model-and-api-endpoints-for-crud-operations-notes",
+        "document_id": "1e86480f-530b-4478-9522-0a940776c67c",
+        "title": "Implement board data model and API endpoints for CRUD operations - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-12"
+      },
+      "f252879b-607c-45b2-b3aa-70add7cc7d53": {
+        "updated_at": "2026-03-25T12:45:08.08663Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-32-build-member-management-ui-on-the-board-settings-screen-notes.md",
+        "slug": "build-member-management-ui-on-the-board-settings-screen-notes",
+        "document_id": "362c5d73-20b3-475e-9ff5-5b583e553fa3",
+        "title": "Build member management UI on the board settings screen - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-32"
+      },
+      "f33dfc51-05fc-4ec0-945d-59d67e56952f": {
+        "updated_at": "2026-03-25T12:43:52.965788Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-8-implement-user-registration-endpoint-with-email-and-password-notes.md",
+        "slug": "implement-user-registration-endpoint-with-email-and-password-notes",
+        "document_id": "53c96b19-05ec-455d-b8bb-e6477d00b767",
+        "title": "Implement user registration endpoint with email and password - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-8"
+      },
+      "f830ea75-a2a8-40d6-9501-1396a6ceaae6": {
+        "updated_at": "2026-03-25T12:44:51.954304Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-30-implement-user-profile-read-and-update-endpoints-notes.md",
+        "slug": "implement-user-profile-read-and-update-endpoints-notes",
+        "document_id": "2f090933-69bd-4136-94aa-b22d2a9d440e",
+        "title": "Implement user profile read and update endpoints - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-30"
+      },
+      "fa5d2499-93a3-4e60-992f-4860a8595cce": {
+        "updated_at": "2026-03-25T12:44:46.67463Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-27-build-board-canvas-ui-with-columns-layout-notes.md",
+        "slug": "build-board-canvas-ui-with-columns-layout-notes",
+        "document_id": "a5b567f3-9697-4880-a887-416e2e559e6b",
+        "title": "Build board canvas UI with columns layout - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-27"
+      },
+      "fcdfa7ef-4011-423c-83e1-d8450193fb30": {
+        "updated_at": "2026-03-25T12:44:31.650675Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-23-implement-member-listing-and-role-update-api-endpoints-notes.md",
+        "slug": "implement-member-listing-and-role-update-api-endpoints-notes",
+        "document_id": "6164331c-107f-4a94-8085-0f2aafa15ddd",
+        "title": "Implement member listing and role update API endpoints - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-23"
+      },
+      "fceb17dd-56b0-4d4e-866f-07f76c52c9e0": {
+        "updated_at": "2026-03-25T12:44:37.602186Z",
+        "local_file": ".hamster/mohammad-safias-team/briefs/lightweight-trello-inspired-task-manager/tasks/moh-24-build-label-management-ui-and-label-display-on-cards-notes.md",
+        "slug": "build-label-management-ui-and-label-display-on-cards-notes",
+        "document_id": "955a31f7-58dd-47c0-8bb1-76f76954277d",
+        "title": "Build label management UI and label display on cards - Notes",
+        "brief_id": "d3ec664a-71b9-43c0-b7ab-6616d660c6af",
+        "display_id": "MOH-24"
+      }
+    },
+    "methods": {},
+    "blueprints": {}
+  }
+}
